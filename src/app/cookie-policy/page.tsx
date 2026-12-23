@@ -10,7 +10,7 @@ const CANONICAL_PATH = '/cookie-policy'
 // per-page OG/Twitter handling is documented in src/lib/page-metadata.ts.
 export const metadata: Metadata = pageMetadata({
   title: PAGE_NAME,
-  description: 'Cookie Policy for Free For Charity website',
+  description: 'Cookie Policy for Minority Wealth Gap website',
   canonical: CANONICAL_PATH,
 })
 

@@ -153,7 +153,7 @@ export const siteConfig: SiteConfig = {
     'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
   url: 'https://ffcworkingsite1.org',
   twitterHandle: '@freeforcharity',
-  contactEmail: 'security@freeforcharity.org',
+  contactEmail: 'admin@minoritywealthgap.org',
   keywords: [
     'nonprofit',
     'charity',
@@ -166,27 +166,20 @@ export const siteConfig: SiteConfig = {
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
-    { label: 'Facebook', href: 'https://www.facebook.com/freeforcharity' },
-    { label: 'X (Twitter)', href: 'https://x.com/freeforcharity1' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/freeforcharity/' },
-    { label: 'GitHub', href: 'https://github.com/FreeForCharity/FFC_Single_Page_Template' },
+    {
+      label: 'Facebook Instagram X (Twitter) YouTube',
+      href: 'https://www.facebook.com/MinorityWealthGap/ https://www.instagram.com/mwgbernice https://x.com/mwgbernice?s=21 https://www.youtube.com/@minoritywealthgap3894',
+    },
   ],
-  ein: '46-2471893',
+  ein: '88-3800775',
   foundingDate: '2014',
   nonprofitStatus: 'https://schema.org/Nonprofit501c3',
-  phone: { display: '(520) 222-8104', tel: '5202228104' },
+  phone: { display: '818-770-9814', tel: '8187709814' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['4030 Wake Forrest Road', 'Suite 349', 'Raleigh, NC 27609'],
-      mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=4030+Wake+Forrest+Road+Suite+349+Raleigh+NC+27609',
-    },
-    {
-      label: 'PA Office Address',
-      lines: ['301 Science Park Road, Suite 119', 'State College, PA 16803'],
-      mapUrl:
-        'https://www.google.com/maps/place/Free+For+Charity/@40.7768455,-77.8963305,17z/data=!3m1!4b1!4m6!3m5!1s0x89cea944b44a2e01:0x6fc2d6bf09e00a0f!8m2!3d40.7768415!4d-77.8937556!16s%2Fg%2F11vzvbl2d7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D',
+      lines: ['Los Angeles, CA'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Los%20Angeles%2C%20CA',
     },
   ],
   guidestar: {
